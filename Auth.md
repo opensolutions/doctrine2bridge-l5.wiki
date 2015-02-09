@@ -54,7 +54,7 @@ To test the authentication:
 echo 'Test failed authentication (result should be false): ';
 var_dump( Auth::attempt( array('username' => 'testuser', 'password' => 'dontknow') ) );
 echo 'Test successful authentication (result should be true): ';
-var_dump( Auth::attempt( array('username' => 'testuser', 'password' => 'qwerty89') ) );
+var_dump( Auth::attempt( array('username' => 'testuser', 'password' => 'qwertyuiop') ) );
 ```
 
 And the expected output is:
